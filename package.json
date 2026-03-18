@@ -1,0 +1,26 @@
+{
+  "name": "storybook",
+  "version": "1.0.0",
+  "description": "App to create Public and private stories",
+  "license": "MIT",
+  "author": "Aditya Gaur",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "start":"cross-env NODE_ENV=production node app",
+    "dev":"cross-env NODE_ENV=development node app"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "mongoose": "^9.3.1",
+    "passport": "^0.7.0",
+    "passport-google-oauth20": "^2.0.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.14"
+  }
+}
